@@ -1,5 +1,5 @@
 /**
- * Kendali Publikasi Jurnal — Web App untuk halaman notesme.site/publikasi/
+ * Kendali Publikasi Jurnal — Web App untuk halaman notesme.xyz/publikasi/
  *
  * Cara pasang (sekali saja):
  * 1. Buka Google Sheet "Data Kendali Publikasi" > Ekstensi > Apps Script.
@@ -62,7 +62,7 @@ function doPost(e) {
 }
 
 function doGet() {
-  return out({ ok: true, info: "Web App Kendali Publikasi aktif. Gunakan dari halaman notesme.site/publikasi/." });
+  return out({ ok: true, info: "Web App Kendali Publikasi aktif. Gunakan dari halaman notesme.xyz/publikasi/." });
 }
 
 function out(o) {

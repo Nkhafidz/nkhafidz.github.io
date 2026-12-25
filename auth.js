@@ -6,7 +6,11 @@
   const PASSWORD_HASH = "7192220195ebb04f635e1c60e75a4e1060149ca7cf58f72912ec63fe836298a2";
 
   const FP_ID_KEY = "notesme_fp_credential_id";
-  const FP_RP_ID = "notesme.site";
+  // rpId WebAuthn harus sama persis saat daftar dan saat login, dan harus domain
+  // situs ini. Diturunkan dari alamat yang sedang dibuka (tanpa "www.") supaya
+  // www.notesme.xyz dan notesme.xyz memakai kredensial yang sama, dan tidak perlu
+  // diedit lagi kalau domain diganti.
+  const FP_RP_ID = window.location.hostname.replace(/^www\./, "");
 
   const path = window.location.pathname.toLowerCase();
   const isLoginPage = path.endsWith("/login.html") || path.endsWith("/login");
